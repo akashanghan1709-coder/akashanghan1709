@@ -1,5 +1,5 @@
 mountpoints:
   /:
-    url: https://guides.adobe.com/eds-workers/akashanghan1709-coder/akashanghan1709/main/docs
+    url: https://github.com/akashanghan1709-coder/akashanghan1709/main/docs
     type: markup
 
